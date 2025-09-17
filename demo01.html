@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>
+        #secondCss3 {
+            color: red;
+            font-size: 20px;
+        }
+
+        a:hover {
+            font-size: 30px;
+        }
+    </style>
+    <title>Document</title>
+    <script>
+        console.log('2-35内嵌式引入');
+        a = confirm('2-35内嵌式引入');
+        console.log(a); 
+    </script>
+    <script src="demo01.js"></script>
+</head>
+
+
+<body>
+    <h1>1</h1>
+    <hr>
+    <input type="button" value="Js行内式引入" onclick="alert('1-Js行内式引入')" />
+    <a href="Javascript:alert( 1-35行内式引入 )">1-35行内式引入</a>
+    <p style="color: red;font-size: 20px;">1</p>
+    <p id="secondCss3">2</p>
+    <p class=".thirdcss3">3</p>
+    <a href="https://www.baidu.com">百度</a>
+    <br>
+    <img src="https://www.baidu.com/img/bd_logo1.png?where=super" alt="百度logo">
+    <br>
+    <audio src="1.mp3" controls></audio>
+    <br>
+
+
+</body>
+
+
+</html>
